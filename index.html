@@ -34,12 +34,39 @@
 
 
 
-    <style>
-p.ex1 {
-    margin-left: 250px;
-}
-        
+        <style>
+        p.ex1 {
+            margin-left: 250px;
+        }
+
+        /* 1. Allows <pre> text to wrap automatically on smaller screens */
+        pre {
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-family: inherit;
+        }
+
+        /* 2. Shrinks images automatically so they never overflow the screen */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* 3. Adjusts margins and table width on narrow screens (tablets/phones) */
+        @media screen and (max-width: 768px) {
+            body {
+                margin-left: 15px !important;
+                margin-right: 15px;
+            }
+            p.ex1 {
+                margin-left: 0;
+            }
+            table {
+                width: 100%;
+            }
+        }
     </style>
+
    
     <script type=”text/javascript” src=https://www.gstatic.com/charts/loader.js></script>
     
